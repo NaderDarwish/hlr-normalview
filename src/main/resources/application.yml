@@ -1,0 +1,17 @@
+server:
+  port: 8080
+
+spring:
+  application:
+    name: hlr-normalview
+
+hlr:
+  soap:
+    endpoint: "http://localhost:8081/HLRMockService"
+    username: "testuser"
+    password: "testpass"
+
+
+jwt:
+  secret: mySecretKey12345
+  expiration: 3600000
